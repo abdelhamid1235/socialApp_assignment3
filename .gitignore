@@ -1,0 +1,5 @@
+.env.development
+.env.production
+node_modules
+dist
+socialapp-40ec3-firebase-adminsdk-fbsvc-e485ec8e4f.json
